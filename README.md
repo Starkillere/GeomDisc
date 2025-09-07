@@ -19,7 +19,7 @@ On passe par plusieurs étapes :
 
 ### Installation des dépendances
 ```bash
-git clone <url-du-repo>
+git clone https://github.com/Starkillere/GeomDisc
 cd geom_discrete_project
 pip install -r requirements.txt
 # GeomDisc
